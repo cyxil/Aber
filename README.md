@@ -10,7 +10,7 @@ Aber 是一款 Windows 桌面工具箱，主要用于个人学习和日常自用
 
 ## 下载安装
 
-**首个公开安装包尚未发布。** 发布后，请前往 [GitHub Releases](https://github.com/cyxil/Aber/releases) 下载安装程序。仓库页面的「Download ZIP」只包含介绍文档和截图。
+**首个公开安装包已发布。** 发布后，请前往 [GitHub Releases](https://github.com/cyxil/Aber/releases) 下载安装程序。仓库页面的「Download ZIP」只包含介绍文档和截图。
 
 **系统要求**　Windows 10 22H2 或 Windows 11，x64 架构。
 
